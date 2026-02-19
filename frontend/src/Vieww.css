@@ -1,0 +1,27 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.vieww 
+{
+    height: 93vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgb(73, 48, 93);
+}
+.vieww .box p 
+{
+    padding: 20px;
+    font-size: 18px;
+    text-align: left;
+}
+
+.vieww .box p b
+{
+    color: rgb(255, 255, 255);    
+    text-align: left;
+}

@@ -1,0 +1,223 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* background-color: rgb(62, 8, 85); */
+    /* color: rgb(174, 69, 220); */
+
+
+}
+.crud 
+{
+    width: 90%;
+    margin:  30px auto;
+    background-color: white;
+    border: 2px solid rgb(92, 13, 126);
+    box-shadow: 2px 2px 16px 4px rgb(37, 5, 51);
+    padding: 20px;
+    border-radius: 10px;
+}
+.one button 
+{
+    border: 2px solid rgb(62, 11, 84);
+    background-color: rgb(174, 69, 220);
+    color: white;
+    padding: 4px 6px;
+    font-size: 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.one button:hover 
+{
+    background-color: rgb(91, 20, 122);
+    transition: 0.3s;
+}
+.one 
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap-reverse;
+}
+.one input
+{
+    padding: 5px 8px;
+    border: 2px solid rgb(174, 69, 220);
+    font-size: 18px;
+    border-radius: 6px;
+    margin: 0;
+    outline: none;
+    width: 40%;
+}
+.one input:hover
+{
+    border: 2px solid rgb(105, 0, 151);
+}
+
+@media(max-width : 550px)
+{
+    .one 
+    {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        flex-direction: column;
+        flex-wrap: wrap-reverse;
+        
+    }
+    .one input
+    {
+        padding: 5px 8px;
+        border: 2px solid rgb(174, 69, 220);
+        font-size: 18px;
+        border-radius: 6px;
+        outline: none;
+        width: 90%;
+        margin: 10px auto;
+    }
+    .one button 
+    {
+        border: 2px solid rgb(62, 11, 84);
+        background-color: rgb(174, 69, 220);
+        color: white;
+        padding: 4px 6px;
+        font-size: 16px;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+}
+
+
+.crud .two 
+{
+    /* display: flex; */
+    margin: 40px 0 0 0 ;
+
+}
+.crud .twoo 
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 0px 0 0px 0;
+    background-color: rgb(62, 8, 85);
+    padding: 20px;
+    border: 2px solid white;
+    /* border-radius: 3px; */
+    color: white;
+}
+.two .twooo 
+{
+    background-color: rgb(174, 69, 220);
+}
+
+.buttons button
+{
+    padding: 4px 6px;
+    font-size: 17px;
+    margin:  3px;
+    border-radius: 5px;
+    border: 0;
+}
+.buttons .view
+{
+    color: white;
+    background-color: rgb(8, 98, 154);
+    transition: 0.3s;
+}
+
+.buttons .view:hover
+{
+    color: white;
+    background-color: rgb(38, 141, 205);
+    transition: 0.3s;
+}
+/* ------------------- */
+.buttons .edit
+{
+    color: white;
+    background-color: rgb(17, 137, 15);
+    transition: 0.3s;
+}
+
+.buttons .edit:hover
+{
+    color: white;
+    background-color: rgb(46, 196, 44);
+    transition: 0.3s;
+}
+
+/* ---------------------------- */
+
+.buttons .delete
+{
+    color: white;
+    background-color: rgb(112, 13, 31);
+    transition: 0.3s;
+}
+
+.buttons .delete:hover
+{
+    color: white;
+    background-color: rgb(209, 43, 74);
+    transition: 0.3s;
+}
+
+/* --------------------- */
+
+.table 
+{
+    width: 100%;
+}
+.databox 
+{
+    text-align: center;
+}
+.databox td 
+{
+    padding: 10px;
+}
+.title 
+{
+    background-color: rgb(92, 13, 126);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Header */
+.table thead {
+    background-color: #111827;
+    color: white;
+}
+
+.table th {
+    padding: 14px;
+    text-align: center;
+}
+
+/* Body rows */
+.table td {
+    padding: 12px;
+    text-align: center;
+}
+
+/* ✅ Odd & Even row colors */
+.table tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #77a9da;
+}
+
+/* Hover effect */
+.table tbody tr:hover {
+    background-color: #fac031;
+    transition: 0.3s;
+}

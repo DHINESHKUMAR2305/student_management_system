@@ -1,0 +1,45 @@
+
+[
+  {
+    "name": "Dhinesh Kumar",
+    "registerNo": 210001,
+    "district": "Coimbatore",
+    "phoneNo": "9876543210",
+    "dept": "CSE"
+  },
+  {
+    "name": "Arun Prakash",
+    "registerNo": 210002,
+    "district": "Salem",
+    "phoneNo": "9786543210",
+    "dept": "IT"
+  },
+  {
+    "name": "Sathish Kumar",
+    "registerNo": 210003,
+    "district": "Madurai",
+    "phoneNo": "9123456789",
+    "dept": "AIML"
+  },
+  {
+    "name": "Kavya Devi",
+    "registerNo": 210004,
+    "district": "Trichy",
+    "phoneNo": "9898989898",
+    "dept": "ECE"
+  },
+  {
+    "name": "Manoj Kumar",
+    "registerNo": 210005,
+    "district": "Erode",
+    "phoneNo": "9567894321",
+    "dept": "MECH"
+  },
+  {
+    "name": "Priya Sharma",
+    "registerNo": 210006,
+    "district": "Chennai",
+    "phoneNo": "9345678901",
+    "dept": "CSBS"
+  }
+]
